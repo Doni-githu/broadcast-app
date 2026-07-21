@@ -18,7 +18,7 @@ Although the project is fairly small, it helped me better understand how real-ti
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Backend
 - Node.js
@@ -32,7 +32,7 @@ Although the project is fairly small, it helped me better understand how real-ti
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 broadcast-app/

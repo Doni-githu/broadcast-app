@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Broadcast Chat</h1>
+
+        <div class="inputs">
+            <input type="text" placeholder="Your Name" id="handler">
+            <input type="text" placeholder="Type your message..." id="message">
+        </div>
+
+        <button id="send">Send Message</button>
+
+        <div class="chat"></div>
+    </div>
+    <script src="https://cdn.socket.io/4.8.3/socket.io.min.js"
+        integrity="sha384-kzavj5fiMwLKzzD1f8S7TeoVIEi7uKHvbTA3ueZkrzYq75pNQUiUi6Dy98Q3fxb0"
+        crossorigin="anonymous"></script>
+    <script src="./main.js"></script>
+
+</body>
+
+</html>

@@ -88,6 +88,12 @@ When a user sends a message, the server immediately broadcasts it to every conne
 
 The application also listens for typing events. While someone is typing, other users will briefly see a typing notification, making the chat feel more interactive.
 
+
+## These are screen shots from project
+
+![First photo](screen-shots/first_user.png)
+![Second photo](./screen-shots/second.png).
+
 ---
 
 ## What I Learned
